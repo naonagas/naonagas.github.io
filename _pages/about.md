@@ -14,3 +14,8 @@ I am interested in macroeconomics and econometrics, with a particular focus on m
 [Curriculum Vitae](https://naonagas.github.io/files/cv_naoyanagasaka.pdf)
 
 [Japanese Profile（日本語プロフィール）](https://naonagas.github.io/japanese/)
+
+---
+
+<sub>
+  The views expressed on this website are my own and do not necessarily reflect those of my affiliated institution.</sub>
